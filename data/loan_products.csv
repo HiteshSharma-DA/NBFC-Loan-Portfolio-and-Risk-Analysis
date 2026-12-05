@@ -1,0 +1,13 @@
+product_id,product_name,category,secured_flag,min_amount,max_amount,min_tenure_months,max_tenure_months,base_interest_rate,processing_fee_pct,active_flag,Security Type,Product Status,Short Product Name
+"PRD001","Consumer Durable Loan","Retail",0,5000,250000,3,24,13.5,2,1,"Unsecured","Active","Consumer Durable"
+"PRD002","Personal Loan","Retail",0,25000,2500000,6,60,14,2.5,1,"Unsecured","Active","Personal Loan"
+"PRD003","Digital Personal Loan","Digital",0,10000,500000,3,36,16,2.5,1,"Unsecured","Active","Digital Personal"
+"PRD004","Two-Wheeler Loan","Vehicle",1,30000,300000,6,48,12.5,1.5,1,"Secured","Active","Two-Wheeler Loan"
+"PRD005","Used Car Loan","Vehicle",1,100000,1500000,12,60,13,2,1,"Secured","Active","Used Car Loan"
+"PRD006","MSME Business Loan","SME",0,100000,5000000,12,72,15,2,1,"Unsecured","Active","MSME Loan"
+"PRD007","Professional Loan","SME",0,100000,3000000,12,60,14.5,1.8,1,"Unsecured","Active","Professional"
+"PRD008","Loan Against Property","Secured",1,500000,15000000,24,180,10.5,1,1,"Secured","Active","LAP"
+"PRD009","Rural Consumer Loan","Rural",0,10000,300000,6,36,15.5,2,1,"Unsecured","Active","Rural Consumer Loan"
+"PRD010","Commercial Equipment Loan","SME",1,200000,8000000,12,84,12,1.5,1,"Secured","Active","Commercial Equip."
+"PRD011","Medical Equipment Loan","Professional",1,200000,6000000,12,84,11.5,1.5,1,"Secured","Active","Medical Equip."
+"PRD012","EMI Card Financing","Retail",0,3000,200000,3,24,14,1.5,1,"Unsecured","Active","EMI Card"
